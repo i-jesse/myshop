@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ernest Chemist - Providing quality and affordable medicines</title>
+  <meta name="description" content="Manufacturer, retailer, and distributor of pharmaceutical products in Ghana and beyond.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo" aria-label="Ernest Chemists Limited home">
+        <img src="images/logo.png" alt="" width="46" height="46">
+        <span class="logo-text"><b>ERNEST</b><small>Chemists Limited</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="pulse"></span> Your trusted local pharmacy</p>
+          <h1>Quality drugs and <em>care for your whole family.</em></h1>
+          <p class="lead">Genuine medicines, health products and medical advice to help you feel better and get well sooner.</p>
+          <form class="hero-search" action="shop.html" method="get">
+            <input type="search" name="q" placeholder="Search paracetamol, vitamin C, thermometer…" aria-label="Search products">
+            <button class="btn" type="submit">Search</button>
+          </form>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn btn-light">Shop all medicines</a>
+            <a href="#featured" class="btn btn-ghost-light">See popular drugs</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="blob b1"></div>
+          <div class="blob b2"></div>
+          <div class="blob b3"></div>
+          <img class="hero-logo" src="images/logo.png" alt="">
+          <img class="float f1" src="images/products/vitamin-c.jpg" alt="">
+          <img class="float f2" src="images/products/cough-syrup.jpg" alt="">
+          <img class="float f3" src="images/products/malaria-test.jpg" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="perks">
+      <div class="container perks-grid">
+        <div><strong>Free Delivery</strong><span>on orders above GH₵100</span></div>
+        <div><strong>48-hours return</strong><span>no stress at all</span></div>
+        <div><strong>Drugs made and delivered to you</strong><span>for your wellbeing</span></div>
+        <div><strong>Fair prices</strong><span>All prices in Ghana cedis</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Popular drugs</h2>
+          <a href="shop.html" class="link">See all →</a>
+        </div>
+        <div class="grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by use</h2>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <section class="section steps-section">
+      <div class="container">
+        <div class="section-head"><h2>Order in 3 easy steps</h2></div>
+        <div class="steps">
+          <div class="step"><span class="step-no">1</span><h3>Choose</h3><p>Browse our products or search for what you need.</p></div>
+          <div class="step"><span class="step-no">2</span><h3>Add to cart</h3><p>Check your items and total in Ghana cedis.</p></div>
+          <div class="step"><span class="step-no">3</span><h3>Get it delivered</h3><p>Pick up in store or have it brought to your door.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about">
+        <h2>About us</h2>
+        <p>Ernest chemist is a pharmaceutical company built to provide quality drugs for your wellbeing. We make and distribute drugs that are safe, effective, and affordable.</p>
+        <p class="notice">Always read the label and follow the directions. If symptoms persist, see a doctor or pharmacist.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="" width="40" height="40">
+        <div><b>Ernest Chemists Limited</b><br>Accra, Ghana</div>
+      </div>
+      <p>&copy; <span id="year"></span> Ernest Chemist. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Total</span><strong id="cart-total">GH₵ 0.00</strong></div>
+      <button class="btn btn-block" data-checkout>Checkout</button>
+    </div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
